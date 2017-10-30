@@ -2,7 +2,7 @@ Welcome to the sortphotos wiki!
 
 ## Code snippets
 
-`""" exemple to rename files
+""" exemple to rename files
 """
 
 fld = '/Your/path/to/main/folder/'
@@ -14,4 +14,4 @@ for root, subdirs, files in os.walk(fld):
         splt_name =  name.split('.')
         myname = '_'.join(['My', splt_name[0][-1], splt_name[0], curr_fld + '.' + splt_name[1]])
         newname = os.path.join(fld, curr_fld, myname)
-        os.rename(oldname, newname)`
+        os.rename(oldname, newname)
